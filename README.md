@@ -4,6 +4,8 @@ The small Windows helper for the **Browser Media Controls** widget for iCUE (COR
 
 It replaces the Browser Media Controls Helper module of **Qaem Hub**, which is discontinued. It uses the same port and protocol, so the widget you already have keeps working: there's nothing to update in iCUE.
 
+**[Setup guide](SETUP.md)**: step-by-step setup and troubleshooting. Also on the QaemDev website: https://qaemdev.com/products/browser-media-controls-widget
+
 ## Install
 
 1. **If Qaem Hub is installed, uninstall it first:** Settings > Apps > Installed apps > Qaem Hub > Uninstall. The installer refuses to run while Qaem Hub is installed.
@@ -27,4 +29,7 @@ Settings > Apps > Installed apps > **Browser Media Controls Helper** > Uninstall
 
 ## Support
 
-https://qaemdev.com/products/browser-media-controls-extension
+- [Setup guide](SETUP.md)
+- QaemDev website: https://qaemdev.com/products/browser-media-controls-widget
+- https://qaemdev.com/products/browser-media-controls-extension
+
